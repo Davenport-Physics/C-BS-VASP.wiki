@@ -8,7 +8,7 @@
 
 **-o "filename"** (Tells the program you want to data to be outputted to <filename>)
 
-**-fermi-energy "energy"** (Tells the program you want to subtract this energy from each read value)
+**-fermi-energy "energy"** or **-fe "energy"** (Tells the program you want to subtract this energy from each read value)
 
 **-auto** (Tells the program that you want the fermi energy to be extracted automatically from an OUTCAR file)
 
