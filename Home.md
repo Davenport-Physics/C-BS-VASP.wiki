@@ -12,8 +12,8 @@ The program assumes the following information.
 
 1. You want to generate both a Spin up and Spin down bandstructure
 2. If you do not provide any filename, the code will generate two files called SpinUp and SpinDown
-3. If you do provide a filename, the code will generate two files called "provided-filename"-Up and "provided-filename"-Down. Ex. **-f Generic** will cause the code to generate Generic-Up and Generic-Down
-4. It assumes that you want previous band-structure files to be deleted. Ex. Suppose SpinUp and SpinDown already exist and you rerun the code without providing a different filename, SpinUp and SpinDown will be deleted and replaced by a new SpinUp and SpinDown file.
+3. If you do provide a filename, the code will generate two files called "provided-filename"-Up and "provided-filename"-Down. Ex. **-f Generic** will cause the code to generate Generic-Up and Generic-Down.
+4. It assumes that you want previous band-structure files to be deleted. Ex. Suppose SpinUp and SpinDown already exist and you rerun the code without providing a different filename, SpinUp and SpinDown will then be deleted and replaced by a new SpinUp and SpinDown file.
 
 ## Example Usage
 
