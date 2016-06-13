@@ -4,6 +4,8 @@ To use CBSVASP make sure that you have at **least** the EIGENVAL file within the
 
 Be sure to checkout the [runtime arguments wiki](https://github.com/Davenport-Physics/C-BS-VASP/wiki/Runtime-arguments) for more information regarding runtime use.
 
+Also checkout the [precompiled binaries wiki](https://github.com/Davenport-Physics/C-BS-VASP/wiki/Download-precompiled-binaries) for generically compiled binaries per platform. Currently only 64 bit Linux is supported, however a Windows binary will eventually be available for download.
+
 ## Assumptions made by the program
 
 The program assumes the following information.
