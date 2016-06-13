@@ -1,6 +1,6 @@
 # Introduction
 
-To use CBSVASP make sure that you have at **least** the EIGENVAL file. You may also provide a OUTCAR file if you want the program to automatically extract and subtract the Fermi energy from each band.
+To use CBSVASP make sure that you have at **least** the EIGENVAL file within the same directory as the CBSVASP executable. You may also provide a OUTCAR file if you want the program to automatically extract and subtract the Fermi energy from each band.
 
 ## Assumptions made by the program
 
