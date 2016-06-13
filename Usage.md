@@ -2,6 +2,8 @@
 
 To use CBSVASP make sure that you have at **least** the EIGENVAL file within the same directory as the CBSVASP executable. You may also provide an OUTCAR file if you want CBSVASP to automatically extract and subtract the fermi energy from each band.
 
+Be sure to checkout the [runtime arguments wiki](https://github.com/Davenport-Physics/C-BS-VASP/wiki/Runtime-arguments) for more information regarding runtime use.
+
 ## Assumptions made by the program
 
 The program assumes the following information.
