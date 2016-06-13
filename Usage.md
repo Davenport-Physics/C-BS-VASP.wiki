@@ -14,4 +14,5 @@ The program assumes the following information.
 ## Example Usage
 
 ./CBSVASP -all
+
 ./CBSVASP -o Generic-File-name -auto
