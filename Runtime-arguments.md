@@ -1,5 +1,7 @@
 # Commands
 
+**-all** (Tells the program you want to enable tab delimiters, debug messages and automatically extract the fermi energy from an OUTCAR file)
+
 **-tabs** (Tells the program that you want tabs instead of comma's.)
 
 **-output-file "filename"** (Tells the program that you want the data to be outputted to <filename>)
