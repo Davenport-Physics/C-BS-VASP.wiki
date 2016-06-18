@@ -21,4 +21,4 @@ The program assumes the following information.
 
 ./CBSVASP -o Generic-File-name -auto
 
-./CBSVASP -debug -o Generic-File-name -fe 4.9281 -auto
+./CBSVASP -debug -o Generic-File-name -fe 4.9281
